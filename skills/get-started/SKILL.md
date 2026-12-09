@@ -7,7 +7,7 @@ description: Use when the user wants to start using Hachimo, asks what Hachimo c
 
 Hachimo keeps the user's private English-learning memory: daily plans, lesson records, review cards and progress, the same ones they see in the Hachimo iPhone app.
 
-1. The user connects Hachimo and signs in with their Hachimo account. An active Hachimo Pro subscription is required; without it every tool says Pro is required.
+1. The user connects Hachimo and signs in with their Hachimo account. Hachimo Pro is needed for ongoing use. Without it, each account gets free tries of the AI connection once: up to 5 saves (a saved lesson, a saved plan for today or added review cards each count as one), ending once the 5 saves are used or 7 days have passed since the first use. After that, every tool says Pro is required, reading included.
 2. Suggest a first request:
    - "Show my Hachimo plan for today."
    - "Give me one Hachimo review card without the answer."
