@@ -7,7 +7,8 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 ## Requirements
 
 - A Hachimo account (the one you use in the Hachimo iPhone app).
-- An active Hachimo Pro subscription. Without Pro, every tool returns a short message saying Pro is required.
+- Hachimo Pro for ongoing use. Without Pro, each Hachimo account gets free tries of the AI connection once: up to 5 saves, where saving a lesson (`save_lesson_bundle` or `complete_lesson`, once per lesson), saving today's plan (`save_today_plan`) and adding review cards (`add_srs_items`) each count as one. While they last, the other tools work too.
+- Once the 5 saves are used or 7 days have passed since the first use, the free tries end and do not start again. After that, every tool returns a short message saying Pro is required, and reading from the AI ends too.
 
 ## Connect
 
